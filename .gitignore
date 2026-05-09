@@ -1,0 +1,12 @@
+# Build outputs
+*.exe
+*.o
+*.obj
+
+# Leaderboard runtime data (regenerated locally)
+teams.txt
+matches.txt
+
+# Local copies / bundles
+*_Copy.*
+*.rar
